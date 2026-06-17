@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Authentication Code</title>
+</head>
+<body>
+
+<h2>Enter Authentication Code</h2>
+
+<input type="text" id="codeInput" placeholder="Enter code">
+<button onclick="checkCode()">Submit</button>
+
+<p id="result"></p>
+
+<script>
+function checkCode() {
+  const code = document.getElementById("codeInput").value;
+
+  if (code === "HTT567") {
+    document.getElementById("result").innerText =
+      "Code invalid, try again";
+  } else {
+    document.getElementById("result").innerText =
+      "Code not recognized";
+  }
+}
+</script>
+
+</body>
+</html>
